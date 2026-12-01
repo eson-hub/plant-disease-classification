@@ -1,0 +1,31 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Dataset
+data/
+dataset/
+datasets/
+
+# Trained models
+*.h5
+*.keras
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
+
+# Environment and credentials
+.env
+*.key
+*.pem
+
+# System files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+
+tensorflow
+keras
+xgboost
+scikit-learn
+numpy
+pandas
+matplotlib
+seaborn
+jupyter
+notebook
